@@ -40,9 +40,16 @@
           },
           "defaultConfiguration": "development",
           "options": { "proxyConfig": "proxy.conf.json" }
+        },
+        "test": {
+          "builder": "@angular/build:unit-test",
+          "options": { "tsConfig": "tsconfig.spec.json" }
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "67936d66-8914-4d03-977d-e7e0e3d28225"
   }
 }
 

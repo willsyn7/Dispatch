@@ -34,3 +34,8 @@ type Draft struct {
 	MatchSummary   string    `json:"matchSummary"`
 	CreatedAt      time.Time `json:"createdAt"`
 }
+
+type GmailDraft struct {
+	ID      string `json:"id"`
+	Message struct { ID string `json:"id"` } `json:"message"`
+}

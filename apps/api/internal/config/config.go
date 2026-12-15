@@ -20,6 +20,10 @@ type Config struct {
 	AIEndpoint        string
 	AIDeployment      string
 	AIAPIKey          string
+	GmailClientID     string
+	GmailClientSecret string
+	GmailRefreshToken string
+	GmailFrom         string
 }
 
 func FromEnvironment() Config {
@@ -37,6 +41,10 @@ func FromEnvironment() Config {
 		AIEndpoint:        os.Getenv("AZURE_AI_ENDPOINT"),
 		AIDeployment:      os.Getenv("AZURE_AI_DEPLOYMENT"),
 		AIAPIKey:          os.Getenv("AZURE_AI_API_KEY"),
+		GmailClientID:     os.Getenv("GMAIL_CLIENT_ID"),
+		GmailClientSecret: os.Getenv("GMAIL_CLIENT_SECRET"),
+		GmailRefreshToken: os.Getenv("GMAIL_REFRESH_TOKEN"),
+		GmailFrom:         os.Getenv("GMAIL_FROM"),
 	}
 }
 

@@ -34,3 +34,16 @@ export interface Draft {
   matchSummary: string;
   createdAt: string;
 }
+
+export type ApplicationStatus = 'drafting' | 'applied' | 'interviewing' | 'rejected' | 'offer';
+
+export interface Application {
+  id: string;
+  company: string;
+  title: string;
+  job: JobPosting;
+  status: ApplicationStatus;
+  latestDraftId?: string;
+  createdAt: string;
+  updatedAt: string;
+}
