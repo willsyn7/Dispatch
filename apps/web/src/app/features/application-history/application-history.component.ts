@@ -18,7 +18,7 @@ import { Application, ApplicationStatus, Draft } from '../../core/models/job-pos
         </div>
         @if (app.job.url) { <a [href]="app.job.url" target="_blank" rel="noopener">View job posting</a> }
         <button class="secondary" type="button" (click)="toggleDrafts(app.id)">{{ expanded()[app.id] ? 'Hide drafts' : 'View draft history' }}</button>
-        @if (expanded()[app.id]) { @for (draft of drafts()[app.id] ?? []; track draft.id) {
+        @if (expanded()[app.id]) { @for (draft of drafts()[app.id]; track draft.id) {
           <section class="draft"><h3>Draft · {{ draft.createdAt | date:'medium' }}</h3><p class="summary">{{ draft.matchSummary }}</p><pre>{{ draft.coverLetter }}</pre></section>
         } @if (!(drafts()[app.id]?.length)) { <p>No drafts found.</p> } }
       </article>
